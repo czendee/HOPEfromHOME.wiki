@@ -1,9 +1,8 @@
 Welcome HOPE from HOME
 ## HOPE
 
-* CAPTHER 1
-
-## Be Eleanor Roosevelt.
+*
+##  CHAPTER 1 :Be Eleanor Roosevelt.
 
 Stay curious. Don’t let your upbringing define you, and don’t let anyone accuse you of sticking your nose where it doesn’t belong, be that a mine, or a farm, or a trade deal or simply the pain of someone else you might be able to ease. Know that “the fact that one is active or busy does not necessarily mean that one is either restless or superficial.” Remember that rest can be a salve for grief, but so can work.
 
@@ -20,9 +19,9 @@ See the possibility of flowers in the wasteland, even on your husband’s own gr
 
 
 
-* CHAPTER 2
+* 
 
-##HOPE from HOME: Model to helping each other
+##CHAPTER 2: HOPE from HOME: Model to helping each other
 
 
 
@@ -59,12 +58,11 @@ Initial Phase:
 
 
 
-* CAPITULO 3
-
-## Plan de Arranque
+* 
+## CHAPTER 3: Plan de Arranque
 <Lista de actividades y tiempos para crear esta iniciativa>
 
-* CAPITULO 4
+* 
 
-##Plataforma Tecnologica
+##CHAPTER 4: Plataforma Tecnologica
 Descripcion y diagramas de la plataforma, herramientas y componentes tecnológicos que se utilizarían para esta iniciativa
