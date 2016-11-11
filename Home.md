@@ -40,20 +40,20 @@ Initial Phase:
 
 •	Participants in South part of Mexico   
 * descripción de las actividades que realizaron y como se integrarían>
-*descripción de las zonas y poblaciones a contactar >
-*descripción de las comunidades y asociaciones a contactar >
-*descripción de que recibirían los participantes >
-*descripción de que necesitan los participantes para participar >
-*descripción de que necesitan los participantes para participar >
-*descripción de como ayudarían los participantes >
+* descripción de las zonas y poblaciones a contactar >
+* descripción de las comunidades y asociaciones a contactar >
+* descripción de que recibirían los participantes >
+* descripción de que necesitan los participantes para participar >
+* descripción de que necesitan los participantes para participar >
+* descripción de como ayudarían los participantes >
 
 •	Coordinators in Mexico City
-*descripción de las actividades que realizaron y como se integrarían>
-*descripción de como contactar las zonas y poblaciones a contactar >
-*descripción de las comunidades y asociaciones a contactar >
-*descripción de que actividades harian los coordinadores >
-*descripción de que necesitan los coordinadores para participar >
-*descripción de como ayudarían los coordinadores a los participantes >
+* descripción de las actividades que realizaron y como se integrarían>
+* descripción de como contactar las zonas y poblaciones a contactar >
+* descripción de las comunidades y asociaciones a contactar >
+* descripción de que actividades harian los coordinadores >
+* descripción de que necesitan los coordinadores para participar >
+* descripción de como ayudarían los coordinadores a los participantes >
 
 
 
