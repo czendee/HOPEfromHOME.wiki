@@ -1,7 +1,7 @@
 Welcome HOPE from HOME
 ## HOPE
 
-*
+
 ##  CHAPTER 1 :Be Eleanor Roosevelt.
 
 Stay curious. Don’t let your upbringing define you, and don’t let anyone accuse you of sticking your nose where it doesn’t belong, be that a mine, or a farm, or a trade deal or simply the pain of someone else you might be able to ease. Know that “the fact that one is active or busy does not necessarily mean that one is either restless or superficial.” Remember that rest can be a salve for grief, but so can work.
@@ -29,38 +29,38 @@ Initial Phase:
 
 •	Participants in USA - Appalachian
    
-<descripción de las actividades que realizaron y como se integrarían>
-<descripción de las zonas y poblaciones a contactar >
-<descripción de las comunicadades y asociaciones a contactar >
-<descripción de que recibirían los participantes >
-<descripción de que necesitan los participantes para participar >
-<descripción de que necesitan los participantes para participar >
-<descripción de como ayudarían los participantes >
+*descripción de las actividades que realizaron y como se integrarían>
+* descripción de las zonas y poblaciones a contactar >
+* descripción de las comunicadades y asociaciones a contactar >
+* descripción de que recibirían los participantes >
+* descripción de que necesitan los participantes para participar >
+* descripción de que necesitan los participantes para participar >
+* descripción de como ayudarían los participantes >
 
 
 •	Participants in South part of Mexico   
- <descripción de las actividades que realizaron y como se integrarían>
-<descripción de las zonas y poblaciones a contactar >
-<descripción de las comunidades y asociaciones a contactar >
-<descripción de que recibirían los participantes >
-<descripción de que necesitan los participantes para participar >
-<descripción de que necesitan los participantes para participar >
-<descripción de como ayudarían los participantes >
+* descripción de las actividades que realizaron y como se integrarían>
+*descripción de las zonas y poblaciones a contactar >
+*descripción de las comunidades y asociaciones a contactar >
+*descripción de que recibirían los participantes >
+*descripción de que necesitan los participantes para participar >
+*descripción de que necesitan los participantes para participar >
+*descripción de como ayudarían los participantes >
 
 •	Coordinators in Mexico City
- <descripción de las actividades que realizaron y como se integrarían>
-<descripción de como contactar las zonas y poblaciones a contactar >
-<descripción de las comunidades y asociaciones a contactar >
-<descripción de que actividades harian los coordinadores >
-<descripción de que necesitan los coordinadores para participar >
-<descripción de como ayudarían los coordinadores a los participantes >
+*descripción de las actividades que realizaron y como se integrarían>
+*descripción de como contactar las zonas y poblaciones a contactar >
+*descripción de las comunidades y asociaciones a contactar >
+*descripción de que actividades harian los coordinadores >
+*descripción de que necesitan los coordinadores para participar >
+*descripción de como ayudarían los coordinadores a los participantes >
 
 
 
 
 * 
 ## CHAPTER 3: Plan de Arranque
-<Lista de actividades y tiempos para crear esta iniciativa>
+*Lista de actividades y tiempos para crear esta iniciativa>
 
 * 
 
